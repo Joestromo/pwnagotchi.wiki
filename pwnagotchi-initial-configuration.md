@@ -5,9 +5,14 @@
 <body>
 
 <h1>pwnagotchi initial configuration</h1>
+
 ***
 
-<img width="940" height="593" alt="image" src="https://github.com/user-attachments/assets/eb734dc9-083f-451d-84b6-75c0307c6965" />
+<img width="659" height="192" alt="image" src="https://github.com/user-attachments/assets/d417d6fc-b31e-436c-8323-f6d5ac9e7a55" />
+
+***
+
+<img width="718" height="482" alt="image" src="https://github.com/user-attachments/assets/93a791d1-591a-4aaa-b18f-426ce2f6acaa" />
 
 ***
 
