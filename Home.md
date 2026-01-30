@@ -2,11 +2,25 @@ Welcome to the pwnagotchi wiki!
 
 <h1>Raising a Pwnagotchi: What It Does and How to Build One</h1>
 
+<img width="753" height="341" alt="pwn" src="https://github.com/user-attachments/assets/f683bbb7-1119-4a83-bbbe-227b2ec3d92a" />
+
+
+***
+
+
 **The backend - Pwnagotchi:**
 A Pwnagotchi is a Raspberry Pi–powered Wi-Fi security pet that learns from nearby networks, captures WPA handshakes, and reacts like a Tamagotchi as it works.
 
+
+***
+
+
 **The Hardware - Raspbery Pi:**
 A Raspberry Pi is a low-cost, single-board computer designed to run full operating systems like Linux on hardware small enough to fit in your pocket.
+
+
+***
+
 
 **Pages:**
 * [**Introduction**](https://github.com/Joestromo/pwnagotchi/wiki/Introduction)
