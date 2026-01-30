@@ -2,7 +2,8 @@ Welcome to the pwnagotchi wiki!
 
 <h1>Raising a Pwnagotchi: What It Does and How to Build One</h1>
 
-<img width="753" height="341" alt="pwn" src="https://github.com/user-attachments/assets/f683bbb7-1119-4a83-bbbe-227b2ec3d92a" />
+
+<img width="753" height="341" alt="pwn" src="https://github.com/user-attachments/assets/3e82fe0a-d3c3-47d8-aacb-02e3e2cdef85" />
 
 
 ***
