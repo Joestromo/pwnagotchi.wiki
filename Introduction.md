@@ -43,7 +43,7 @@ Take these lessons learned to heart and you’ll save yourself a lot of frustrat
 
 ***
 
-[**Next page : Introduction --->**](https://github.com/Joestromo/pwnagotchi/wiki/Introduction)
+[**Next page : Imaging --->**](https://github.com/Joestromo/pwnagotchi/wiki/Imaging)
 </body>
 </html>
 
