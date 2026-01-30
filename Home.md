@@ -13,5 +13,5 @@ A Raspberry Pi is a low-cost, single-board computer designed to run full operati
 * Imaging
 * Enabling SSH
 * pwnagotchi default configuration
-* Bluetooth Tethering
+* [text](https://github.com/Joestromo/pwnagotchi/wiki/pwnagotchi-default-configuration)
 
