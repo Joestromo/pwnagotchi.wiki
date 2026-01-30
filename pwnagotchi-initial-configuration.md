@@ -17,7 +17,7 @@ Once you have successfully SSH'd into your Pwnagotchi and are greeted by the com
 **1. Change the Default Passwords:**
 You need to update the password for both the Root (administrator) and Pi (user) accounts.
 
-* Elevate to Root: Type <code>sudo -i<code> and press Enter.
+* Elevate to Root: Type <code>sudo -i</code> and press Enter.
 * Change Root Password: Type <code>passwd</code>, press Enter, and follow the prompts to set a new, secure password.
 * Change Pi User Password: Type <code>passwd pi</code>, press Enter, and set a new password for the standard user.
 
