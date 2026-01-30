@@ -1,6 +1,6 @@
 Welcome to the pwnagotchi wiki!
 
-Raising a Pwnagotchi: What It Does and How to Build One
+<h1>Raising a Pwnagotchi: What It Does and How to Build One</h1>
 
 **The backend - Pwnagotchi:**
 A Pwnagotchi is a Raspberry Pi–powered Wi-Fi security pet that learns from nearby networks, captures WPA handshakes, and reacts like a Tamagotchi as it works.
