@@ -4,9 +4,12 @@
 </head>
 <body>
 <h1>Bluetooth Tethering</h1>
-<p>**Step 8: Bluetooth Pairing & Tethering** - Before starting, ensure your phone is ready:
 
-Enable Bluetooth.
+<p>
+
+**Step 8: Bluetooth Pairing & Tethering** - Before starting, ensure your phone is ready:
+
+**Enable Bluetooth.**
 
 Enable Bluetooth Tethering: Usually found under Settings > Connections > Mobile Hotspot and Tethering.
 
