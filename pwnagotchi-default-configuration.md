@@ -1,0 +1,1 @@
+pwnagotchi default configuration
