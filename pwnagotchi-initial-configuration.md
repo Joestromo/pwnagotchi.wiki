@@ -5,6 +5,9 @@
 <body>
 
 <h1>pwnagotchi initial configuration</h1>
+***
+
+<img width="940" height="593" alt="image" src="https://github.com/user-attachments/assets/eb734dc9-083f-451d-84b6-75c0307c6965" />
 
 ***
 
@@ -86,7 +89,7 @@ Restart the service to apply changes: <code>sudo systemctl restart pwnagotchi</c
 ***
 
 
-
+[**Next page : Bluetooth-Tethering --->**](https://github.com/Joestromo/pwnagotchi/wiki/Bluetooth-Tethering)
 .</p>
 
 </body>
