@@ -79,6 +79,8 @@ When prompted for a password, use the default credentials:
 
 <img width="702" height="683" alt="image" src="https://github.com/user-attachments/assets/5b767c5a-5428-43e6-8542-9cae5b1c4142" />
 
+***
+[**Next page : pwnagotchi default configuration --->**](https://github.com/Joestromo/pwnagotchi/wiki/pwnagotchi-default-configuration)
 </p>
 
 </body>
